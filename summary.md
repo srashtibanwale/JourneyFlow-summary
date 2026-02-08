@@ -4,6 +4,16 @@
 
 🎯 **JourneyFlow - Interview Preparation Guide**
 
+## **🚦 Quick Tips for Interview**
+
+1. **Start with the big picture** → Explain it's a train booking backend
+2. **Highlight security** → JWT, bcrypt, role-based access
+3. **Discuss scalability** → Mention improvements you'd make
+4. **Be honest about limitations** → Shows maturity
+5. **Connect to real-world** → Compare with IRCTC/Trainline
+6. **Show enthusiasm** → Talk about what you learned
+
+
 ## **📋 Project Overview (Elevator Pitch - 30 seconds)**
 
 "JourneyFlow is a **Train Ticket Booking System** backend API built with **Node.js, Express, and MongoDB**. It provides complete functionality for users to search trains between stations, book tickets with unique PNR numbers, and manage bookings. The system includes **JWT-based authentication**, **role-based access control** (Admin/User), and features like real-time seat availability tracking and automated seat allocation."
@@ -268,13 +278,3 @@ export const verifyToken = (req, res, next) => {
 - "Built **complete CRUD operations** with proper error handling"
 
 ---
-
-## **🚦 Quick Tips for Interview**
-
-1. **Start with the big picture** → Explain it's a train booking backend
-2. **Highlight security** → JWT, bcrypt, role-based access
-3. **Discuss scalability** → Mention improvements you'd make
-4. **Be honest about limitations** → Shows maturity
-5. **Connect to real-world** → Compare with IRCTC/Trainline
-6. **Show enthusiasm** → Talk about what you learned
-
